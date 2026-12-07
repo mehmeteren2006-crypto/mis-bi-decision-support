@@ -1,0 +1,2 @@
+# Pure Python 3.10+ standard library implementation (sqlite3, statistics, json, unittest).
+# No external pip dependencies are required to run analytics, tests, or generate the BI dashboard.
